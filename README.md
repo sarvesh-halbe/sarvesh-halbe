@@ -1,4 +1,4 @@
-# sarvesh
+# Sarvesh Halbe
 
 cs @ university of california, davis. based in san francisco.  
 interested in deep learning, ml systems, inference optimization and model performance, and the software engineering that holds it together.
