@@ -10,7 +10,7 @@ previously ml at **deloitte** and ai research & development at **isc**.
 ## 🔭 now
 
 building small, measurable systems projects: llm serving, kernels, gpu-aware serving, and agents with real evaluation.  
-write-ups land on the [website](https://sarveshgif.github.io) as they ship.
+write-ups land on the [website](https://sarvesh-halbe.github.io) as they ship.
 
 ---
 
@@ -24,4 +24,4 @@ backend and software engineering
 
 ## 🧊 elsewhere
 
-[website](https://sarveshgif.github.io) · [linkedin](https://www.linkedin.com/in/sarveshgif) · [email](mailto:sarveshhalbe@gmail.com)
+[website](https://sarvesh-halbe.github.io) · [linkedin](https://www.linkedin.com/in/sarveshgif) · [email](mailto:sarveshhalbe@gmail.com)
